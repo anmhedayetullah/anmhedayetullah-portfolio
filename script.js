@@ -15,6 +15,14 @@ const profiles = {
         url: "https://github.com/anmhedayetullah",
         type: "link"
     },
+    codeforces: {
+        sideTitle: "Codeforces",
+        tag: "COMPETITIVE CODING",
+        handle: "a.n.m.hedayetullah",
+        btnText: "Open Codeforces",
+        url: "https://codeforces.com/profile/a.n.m.hedayetullah",
+        type: "link"
+    },
     whatsapp: {
         sideTitle: "WhatsApp",
         tag: "DIRECT CHAT",
@@ -74,7 +82,7 @@ function triggerPrint(key, btnEl) {
 
     const alreadyOut = viewport.classList.contains("is-printing");
 
-    // একই লোগোতে আবার ক্লিক করলে প্রিন্ট হওয়া কাগজটি ভেতরে ঢুকে যাবে
+    
     if (alreadyOut && currentKey === key) {
         viewport.classList.remove("is-printing");
         document.querySelectorAll(".logo-btn").forEach(b => b.classList.remove("selected"));
@@ -84,7 +92,6 @@ function triggerPrint(key, btnEl) {
         return;
     }
 
-    // নতুন লোগো হাইলাইট করা
     document.querySelectorAll(".logo-btn").forEach(b => b.classList.remove("selected"));
     if (btnEl) btnEl.classList.add("selected");
 
