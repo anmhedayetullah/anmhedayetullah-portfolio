@@ -49,25 +49,132 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: clamp(26px, 4.5vh, 38px);
+    gap: clamp(18px, 3.2vh, 26px);
 }
 
+/* Metallic Silver Shimmer Name & Pill Badge */
 .top-title {
     text-align: center;
 }
 
 .top-title h1 {
-    font-size: clamp(1.35rem, 4.5vw, 1.65rem);
-    font-weight: 500;
-    letter-spacing: -0.02em;
-    line-height: 1.3;
-    color: #f3f4f6;
+    font-size: clamp(1.5rem, 5vw, 1.95rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.25;
+    background: linear-gradient(
+        110deg,
+        #9ca3af 15%,
+        #ffffff 45%,
+        #e5e7eb 55%,
+        #71717a 85%
+    );
+    background-size: 220% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: nameSilverShimmer 4.5s linear infinite;
+    filter: drop-shadow(0 4px 18px rgba(255, 255, 255, 0.12));
+}
+
+@keyframes nameSilverShimmer {
+    0% { background-position: 200% center; }
+    100% { background-position: -200% center; }
 }
 
 .top-title h1 span {
-    color: #9ca3af;
+    display: inline-block;
+    margin-top: 8px;
+    padding: 3px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.04);
+    -webkit-text-fill-color: #a1a1aa;
+    font-family: 'Space Mono', monospace;
     font-weight: 400;
-    font-size: clamp(1.05rem, 3.6vw, 1.25rem);
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+/* Social Media Logos Dock (Arranged Above the Printer, Slightly Smaller) */
+.logo-dock {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+    max-width: 350px;
+}
+
+.logo-btn {
+    --brand: #18181b;
+    --brand-text: #ffffff;
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: #ffffff;
+    color: var(--brand);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+    transition: transform 0.16s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    -webkit-font-smoothing: antialiased;
+    backface-visibility: hidden;
+    transform: translateZ(0);
+}
+
+/* Individual Real Brand Colors */
+.logo-btn[data-key="linkedin"] { --brand: #0A66C2; }
+.logo-btn[data-key="github"] { --brand: #24292F; }
+.logo-btn[data-key="codeforces"] { --brand: #1F8ACB; }
+.logo-btn[data-key="whatsapp"] { --brand: #16A34A; }
+.logo-btn[data-key="email"] { --brand: #EA4335; }
+.logo-btn[data-key="instagram"] { --brand: #E1306C; }
+.logo-btn[data-key="x"] { --brand: #0F1419; }
+.logo-btn[data-key="coffee"] { --brand: #D97706; }
+
+.logo-btn svg {
+    width: 16px;
+    height: 16px;
+    display: block;
+    shape-rendering: geometricPrecision;
+    transition: transform 0.18s ease;
+}
+
+.logo-btn:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(255, 255, 255, 0.16);
+}
+
+.logo-btn:active,
+.logo-btn.selected {
+    background: var(--brand);
+    color: var(--brand-text);
+    border-color: rgba(255, 255, 255, 0.35);
+    transform: translateY(1px);
+    box-shadow: 0 0 14px rgba(255, 255, 255, 0.22);
+}
+
+.logo-btn[data-key="codeforces"].selected {
+    background: #18191f;
+}
+
+/* Instagram gradient when selected */
+.logo-btn[data-key="instagram"].selected {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    border-color: #dc2743;
+}
+
+/* Buy Me a Coffee warm yellow when selected */
+.logo-btn[data-key="coffee"].selected {
+    background: #FFDD00;
+    color: #18181b;
+    border-color: #eab308;
 }
 
 /* Top-Down 3D Shaded White/Grey Printer Chassis */
@@ -102,91 +209,15 @@ body {
     box-shadow: 0 0 8px #10b981;
 }
 
-/* Inner Recessed Tray */
+/* Inner Recessed Tray (Clean top padding since logos moved above) */
 .printer-inner-tray {
     background: linear-gradient(180deg, #cfd1d6 0%, #e1e3e6 100%);
     border-radius: 18px;
-    padding: 14px 12px 18px;
+    padding: 20px 12px 22px;
     position: relative;
     box-shadow:
         inset 0 2px 5px rgba(0, 0, 0, 0.16),
         0 1px 0 rgba(255, 255, 255, 0.75);
-}
-
-/* Social Media Logos Dock (4x2 Crisp Grid) */
-.logo-dock {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 8px;
-    max-width: 240px;
-    margin: 0 auto 14px;
-}
-
-.logo-btn {
-    --brand: #18181b;
-    --brand-text: #ffffff;
-    aspect-ratio: 1 / 1;
-    border-radius: 12px;
-    border: none;
-    background: #ffffff;
-    color: var(--brand);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-    transition: transform 0.16s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
-    -webkit-font-smoothing: antialiased;
-    backface-visibility: hidden;
-    transform: translateZ(0);
-}
-
-/* Individual Real Brand Colors */
-.logo-btn[data-key="linkedin"] { --brand: #0A66C2; }
-.logo-btn[data-key="github"] { --brand: #24292F; }
-.logo-btn[data-key="codeforces"] { --brand: #1F8ACB; }
-.logo-btn[data-key="whatsapp"] { --brand: #16A34A; }
-.logo-btn[data-key="email"] { --brand: #EA4335; }
-.logo-btn[data-key="instagram"] { --brand: #E1306C; }
-.logo-btn[data-key="x"] { --brand: #0F1419; }
-.logo-btn[data-key="coffee"] { --brand: #D97706; }
-
-.logo-btn svg {
-    width: 21px;
-    height: 21px;
-    display: block;
-    shape-rendering: geometricPrecision;
-    transition: transform 0.18s ease;
-}
-
-.logo-btn:hover {
-    background: #ffffff;
-    transform: translateY(-2px);
-    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.16);
-}
-
-.logo-btn:active,
-.logo-btn.selected {
-    background: var(--brand);
-    color: var(--brand-text);
-    transform: translateY(1px);
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-}
-
-.logo-btn[data-key="codeforces"].selected {
-    background: #18191f;
-}
-/* Instagram gradient when selected */
-.logo-btn[data-key="instagram"].selected {
-    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-    border-color: #dc2743;
-}
-
-/* Buy Me a Coffee warm yellow when selected */
-.logo-btn[data-key="coffee"].selected {
-    background: #FFDD00;
-    color: #18181b;
-    border-color: #eab308;
 }
 
 /* Dark Recessed Paper Mouth */
@@ -371,9 +402,14 @@ body {
         border-radius: 28px;
     }
     .logo-dock {
-        gap: 4px;
+        gap: 6px;
+    }
+    .logo-btn {
+        width: 32px;
+        height: 32px;
     }
 }
+
 /* From Uiverse.io by vinodjangid07 - https://uiverse.io/vinodjangid07/sweet-jellyfish-62 */
 /* MIT License, Copyright (c) vinodjangid07 (Vinod Jangid) */
 
@@ -467,6 +503,7 @@ body {
     color: transparent;
   }
 }
+
 /* From Uiverse.io by Shoh2008 - https://uiverse.io/Shoh2008/red-mouse-25 */
 /* MIT License, Copyright (c) Shoh2008 (c0der) */
 
