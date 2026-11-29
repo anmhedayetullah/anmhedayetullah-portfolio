@@ -96,7 +96,7 @@ body {
     text-transform: uppercase;
 }
 
-/* Social Media Logos Dock (Arranged Above the Printer, Slightly Smaller) */
+/* Social Media Logos Dock (Arranged Above the Printer) */
 .logo-dock {
     display: flex;
     align-items: center;
@@ -194,8 +194,8 @@ body {
 
 .printer-status-dot {
     position: absolute;
-    top: 14px;
-    right: 26px;
+    top: 13px;
+    right: 22px;
     width: 6px;
     height: 6px;
     border-radius: 50%;
@@ -209,7 +209,7 @@ body {
     box-shadow: 0 0 8px #10b981;
 }
 
-/* Inner Recessed Tray (Clean top padding since logos moved above) */
+/* Inner Recessed Tray */
 .printer-inner-tray {
     background: linear-gradient(180deg, #cfd1d6 0%, #e1e3e6 100%);
     border-radius: 18px;
@@ -236,7 +236,7 @@ body {
 
 /* Paper Viewport */
 .paper-viewport {
-    width: 74%;
+    width: 76%;
     margin: -8px auto 0;
     max-height: 0;
     overflow: hidden;
@@ -396,26 +396,58 @@ body {
     font-size: 0.74rem;
 }
 
-@media (max-width: 480px) {
+/* Mobile Responsive Compact Layout */
+@media (max-width: 600px) {
     .printer-chassis {
-        width: 72vw;
-        max-width: 265px;
-        padding: 16px 15px 20px;
-        border-radius: 24px;
+        width: 66vw;
+        max-width: 240px;
+        padding: 14px 14px 18px;
+        border-radius: 22px;
+    }
+    .printer-status-dot {
+        top: 9px;
+        right: 16px;
+        width: 5px;
+        height: 5px;
     }
     .printer-inner-tray {
-        padding: 14px 9px 16px;
-        border-radius: 14px;
+        padding: 13px 8px 15px;
+        border-radius: 13px;
+    }
+    .paper-exit-mouth {
+        width: 86%;
+        height: 14px;
     }
     .paper-viewport {
-        width: 82%;
+        width: 84%;
+        margin-top: -6px;
     }
     .sheet-content {
-        padding: 8px 10px 16px 12px;
-        min-height: 145px;
+        padding: 6px 9px 14px 11px;
+        min-height: 135px;
+    }
+    .sheet-handle {
+        font-size: 0.78rem;
+        margin-bottom: 10px;
+    }
+    .sheet-link-btn {
+        font-size: 0.68rem;
+        padding: 7px 10px;
+    }
+    .sheet-side-title {
+        font-size: 0.82rem;
+        padding-left: 4px;
+    }
+    .printer-front-seam {
+        margin-top: 12px;
+    }
+    .printer-front-seam::before,
+    .printer-front-seam::after {
+        top: -12px;
+        height: 36px;
     }
     .logo-dock {
-        max-width: 86vw;
+        max-width: 84vw;
         gap: 6px;
     }
     .logo-btn {
@@ -428,13 +460,11 @@ body {
         height: 14px;
     }
     .cat-loader-wall {
-        width: 215px;
+        width: 200px;
     }
 }
 
 /* From Uiverse.io by vinodjangid07 - https://uiverse.io/vinodjangid07/sweet-jellyfish-62 */
-/* MIT License, Copyright (c) vinodjangid07 (Vinod Jangid) */
-
 .cat-loader {
   width: fit-content;
   height: fit-content;
@@ -527,8 +557,6 @@ body {
 }
 
 /* From Uiverse.io by Shoh2008 - https://uiverse.io/Shoh2008/red-mouse-25 */
-/* MIT License, Copyright (c) Shoh2008 (c0der) */
-
 .page-preloader {
   position: fixed;
   inset: 0;
