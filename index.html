@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>A N M Hedayetullah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <body>
+
+    <!-- Fullscreen 1-Second Preloader -->
+    <div class="page-preloader" id="pagePreloader" aria-hidden="true">
+        <div class="page-preloader-hourglass"></div>
+    </div>
+
+    <div class="bg-subtle-glow"></div>
+
+    <div class="bg-subtle-glow"></div>
+
+    <main class="stage">
+        <!-- Minimal Header -->
+        <header class="top-title">
+            <h1>A N M Hedayetullah<br><span>Portfolio Coming Soon</span></h1>
+        </header>
+               <br> <br><br><br><br><br>
+
+        <!-- Top-Down 3D Shaded White/Silver Printer Chassis -->
+        <div class="printer-chassis">
+            <!-- Status LED -->
+            <div class="printer-status-dot" id="printerLed"></div>
+
+            <!-- Inner Recessed Tray -->
+            <div class="printer-inner-tray">
+                <!-- Official Modern Filled Brand Logos -->
+                <div class="logo-dock" aria-label="Social Media Links">
+                    <!-- 1. Official LinkedIn Logo -->
+                    <button type="button" class="logo-btn" data-key="linkedin" title="LinkedIn" onclick="triggerPrint('linkedin', this)">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </button>
+
+                    <!-- 2. Official GitHub Logo -->
+                    <button type="button" class="logo-btn" data-key="github" title="GitHub" onclick="triggerPrint('github', this)">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                        </svg>
+                    </button>
+
+                    <!-- 3. Official WhatsApp Logo -->
+                    <button type="button" class="logo-btn" data-key="whatsapp" title="WhatsApp" onclick="triggerPrint('whatsapp', this)">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
+                        </svg>
+                    </button>
+
+                    <!-- 4. Official Gmail / Email Logo -->
+                    <button type="button" class="logo-btn" data-key="email" title="Copy Email" onclick="triggerPrint('email', this)">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+                        </svg>
+                    </button>
+
+                    <!-- 5. Official Instagram Logo -->
+                    <button type="button" class="logo-btn" data-key="instagram" title="Instagram" onclick="triggerPrint('instagram', this)">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </button>
+
+                    <!-- 6. Official X (Twitter) Logo -->
+                    <button type="button" class="logo-btn" data-key="x" title="X (Twitter)" onclick="triggerPrint('x', this)">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/>
+                        </svg>
+                    </button>
+
+                    <!-- 7. Official Buy Me a Coffee Logo -->
+                    <button type="button" class="logo-btn" data-key="coffee" title="Buy Me a Coffee" onclick="triggerPrint('coffee', this)">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.216 6.415l-.132-.666c-.119-.598-.388-1.163-1.001-1.379-.197-.069-.42-.098-.57-.241-.152-.143-.196-.366-.231-.572-.065-.378-.125-.756-.192-1.133-.057-.325-.102-.69-.25-.987-.195-.4-.597-.634-.996-.788a5.723 5.723 0 0 0-.626-.194c-1-.263-2.05-.36-3.077-.416a25.834 25.834 0 0 0-3.7.062c-.915.083-1.88.184-2.75.5-.318.116-.646.256-.888.501-.297.302-.393.77-.177 1.146.154.267.415.456.692.58.36.162.737.284 1.123.366 1.775.366 3.58.47 5.388.458 1.434-.01 2.867-.116 4.29-.292.19-.023.437-.046.565.118.133.17.074.432.043.628-.083.527-.18 1.053-.285 1.577-.032.162-.065.335-.193.442-.144.12-.353.116-.534.111-1.99-.056-3.98-.112-5.97-.112-1.923 0-3.846.05-5.768.146-.36.018-.753.035-1.033.26-.25.2-.362.523-.417.835-.118.674-.237 1.348-.355 2.022-.04.227-.076.475.041.674.132.226.41.307.667.345.676.1 1.364.132 2.047.152l1.298 9.212c.134.95.268 1.9.403 2.85.116.82.345 1.662.942 2.248.622.61 1.522.842 2.382.912 1.15.093 2.31.084 3.462.012.905-.056 1.832-.175 2.633-.608.77-.417 1.242-1.203 1.404-2.054.172-.903.296-1.815.424-2.725l1.132-8.046c.624-.036 1.253-.09 1.868-.216.298-.061.613-.157.798-.4.198-.259.21-.606.153-.925zm-4.14 9.575c-.128.908-.256 1.816-.384 2.724-.068.483-.143.998-.463 1.37-.335.39-.881.503-1.383.548-1.045.094-2.1.095-3.146.012-.525-.042-1.092-.137-1.464-.516-.362-.368-.45-.91-.522-1.414l-1.15-8.163c2.473-.06 4.948-.055 7.42.015l-1.132 8.044c-.06.426-.12.852-.18 1.278.133-.945.266-1.89.4-2.835l.004-.063z"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Dark Paper Exit Slot -->
+                <div class="paper-exit-mouth">
+                    <div class="roller-shadow"></div>
+                </div>
+
+                <!-- Smoothly Emerging Curved Paper Sheet -->
+                <div class="paper-viewport" id="paperViewport">
+                    <div class="printed-sheet" id="printedSheet">
+                        <div class="sheet-curve-shading"></div>
+
+                        <div class="sheet-content">
+                            <div class="sheet-main">
+                                <span class="sheet-tag" id="sheetTag">SOCIAL PROFILE</span>
+                                <div class="sheet-handle" id="sheetHandle">@anmhedayetullah</div>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="sheet-link-btn" id="sheetLinkBtn">
+                                    <span id="sheetLinkText">Visit Profile</span>
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="7" y1="17" x2="17" y2="7"></line>
+                                        <polyline points="7 7 17 7 17 17"></polyline>
+                                    </svg>
+                                </a>
+                            </div>
+
+                            <div class="sheet-side-title" id="sheetSideTitle">Instagram</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Front Chassis Seam Line -->
+            <div class="printer-front-seam"></div>
+        </div>
+
+        <!-- Sleeping White Cat Loader (Between Printer & Footer) -->
+        <div class="cat-loader" aria-hidden="true">
+            <div class="cat-loader-wrapper">
+                <div class="cat-loader-catContainer">
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 733 673"
+                        class="cat-loader-catbody"
+                    >
+                        <path
+                            fill="#f4f4f6"
+                            d="M111.002 139.5C270.502 -24.5001 471.503 2.4997 621.002 139.5C770.501 276.5 768.504 627.5 621.002 649.5C473.5 671.5 246 687.5 111.002 649.5C-23.9964 611.5 -48.4982 303.5 111.002 139.5Z"
+                        ></path>
+                        <path fill="#f4f4f6" d="M184 9L270.603 159H97.3975L184 9Z"></path>
+                        <path fill="#f4f4f6" d="M541 0L627.603 150H454.397L541 0Z"></path>
+                    </svg>
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 158 564"
+                        class="cat-loader-tail"
+                    >
+                        <path
+                            fill="#e4e4e7"
+                            d="M5.97602 76.066C-11.1099 41.6747 12.9018 0 51.3036 0V0C71.5336 0 89.8636 12.2558 97.2565 31.0866C173.697 225.792 180.478 345.852 97.0691 536.666C89.7636 553.378 73.0672 564 54.8273 564V564C16.9427 564 -5.4224 521.149 13.0712 488.085C90.2225 350.15 87.9612 241.089 5.97602 76.066Z"
+                        ></path>
+                    </svg>
+                    <div class="cat-loader-text">
+                        <span class="cat-loader-bigzzz">Z</span>
+                        <span class="cat-loader-zzz">Z</span>
+                    </div>
+                </div>
+                <div class="cat-loader-wallContainer">
+                    <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 500 126"
+                        class="cat-loader-wall"
+                    >
+                        <line stroke-width="6" stroke="#52525b" y2="3" x2="450" y1="3" x1="50"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="85" x2="400" y1="85" x1="100"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="122" x2="375" y1="122" x1="125"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="43" x2="500" y1="43"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="1.99391" x2="115.5" y1="43.0061" x1="115.5"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="2.00002" x2="189" y1="43.0122" x1="189"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="2.00612" x2="262.5" y1="43.0183" x1="262.5"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="2.01222" x2="336" y1="43.0244" x1="336"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="2.01833" x2="409.5" y1="43.0305" x1="409.5"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="43" x2="153" y1="84.0122" x1="153"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="43" x2="228" y1="84.0122" x1="228"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="43" x2="303" y1="84.0122" x1="303"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="43" x2="378" y1="84.0122" x1="378"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="84" x2="192" y1="125.012" x1="192"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="84" x2="267" y1="125.012" x1="267"></line>
+                        <line stroke-width="6" stroke="#52525b" y2="84" x2="342" y1="125.012" x1="342"></line>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Caption -->
+        <footer class="bottom-caption">
+            <br> 
+            <br> <br> <br>
+            <span>&copy; 2026 A N M Hedayetullah</span>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
